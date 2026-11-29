@@ -1,0 +1,12 @@
+# Curator AI - Mobile Player
+
+> Android/mobile Capacitor client for Curator AI media streaming and AI study roadmaps.
+
+## Overview
+- Packages the mobile-optimized React/Vite UI with Capacitor Android runtime.
+- Connects to Curator AI services for media discovery and playback on mobile devices.
+
+## Key Files
+- `index.html` — Mobile PWA/Capacitor entrypoint
+- `public/sitemap.xml` — XML Sitemap
+- `android/` — Capacitor Android native wrapper
